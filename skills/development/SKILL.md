@@ -41,7 +41,7 @@ These give any AI the context it needs:
 - `DESIGN.md` keeps a short summary of each part and a link to its sub-design. The details live only in the sub-design.
 - Anything that two or more parts share, such as interfaces, common rules and overall style, stays in `DESIGN.md`.
 - To work on one part, read the overview in `DESIGN.md` and that part's sub-design. Do not read the other sub-designs unless the task touches them.
-- During the brainstorm, suggest if the `DESIGN.md` can be broken down into `SUBDESIGN.md` parts.
+- During the brainstorm, suggest if the `DESIGN.md` can be broken down into `SUBDESIGN-<NAME>.md` parts.
 
 **STATUS.md** stays within about one page:
 
@@ -60,7 +60,7 @@ When an 11th task is done, remove the oldest row. The rest is in the git history
 
 1. Brainstorm with me: what it should do, what it should not do, who uses it, and how we know it works.
 2. Compare the main approaches and their tradeoffs. I choose.
-3. Write `DESIGN.md`/`SUBDESIGN.md` and let me review it.
+3. Write `DESIGN.md`/`SUBDESIGN-<NAME>.md` and let me review it.
 4. Split the work into tasks and put them in `STATUS.md`.
 
 ## Starting a session
