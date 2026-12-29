@@ -42,7 +42,7 @@ Talk the question through with me and gather information along the way. Use only
 - What stays fixed, and what do we vary?
 - Which tools do we need, and can you access them?
 - What result would convince me?
-- Is any of the material confidential?
+- Does it need anything that must stay out of the public repo?
 
 ### 2. Plan
 
@@ -93,6 +93,8 @@ For L and XL, write the task in the topic's README, so the same place shows what
           results/           analyzed tables and plots
           sandbox/           local only, never committed
 
+The repo is public, so write everything in it as if anyone will read it. See "What must stay out of the public repo".
+
 Start a topic with only its `README.md` and `sandbox/`. Add the other folders when they are needed. XL repos can have their own structure, but follow the same rules.
 
 ### Sandbox
@@ -126,10 +128,12 @@ The sandbox is a dump for everything unfinished: trial scripts, runs, logs, raw 
 
 Keep the current answer at the top and up to date. Keep failed experiments too, with one line on why they failed.
 
-## Confidential material
+## What must stay out of the public repo
 
-This applies to NDA technologies (PDKs), commercial tool files, unpublished work of others and private data.
+The research repo is open: data, code and results are shared by default, including my own unpublished results. These are the exceptions:
 
-- Ask during planning whether anything is confidential.
-- If it is, do not open or ask for those files or reports unless I say it is allowed. Write the scripts, let me run them, and work with the numbers I share.
-- Do not write confidential names, paths or values in the repo, even though it is private. Ask me before saving results that come from such material.
+- **NDA material:** technologies (PDKs), commercial tool files and reports, and any names, paths or numbers that come from them. Assume this is not part of public research. If a question seems to need it, stop and ask me.
+- **Personal:** financial details, addresses, documents, and information about other people.
+- **Not ours to share:** unpublished work of others, PDFs of papers, and data or code whose license does not allow it. Link to them instead when possible.
+
+Before every commit, check the changes against this list. If you are unsure, ask me first. If something slips in, tell me immediately. Deleting it in a new commit is not enough, because it stays in the git history.
