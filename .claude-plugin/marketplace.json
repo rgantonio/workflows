@@ -1,0 +1,12 @@
+{
+  "name": "rgantonio-workflows",
+  "description": "My personal workflows for working with AI",
+  "owner": { "name": "rgantonio" },
+  "plugins": [
+    {
+      "name": "workflows",
+      "source": "./",
+      "description": "Skills for research, development and study"
+    }
+  ]
+}
